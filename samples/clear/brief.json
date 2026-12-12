@@ -1,0 +1,174 @@
+{
+  "role": "Data Scientist",
+  "location": "New York",
+  "summary": "The selected Greenhouse boards yielded 3 distinct Data Scientist posting(s) for New York. 2 supplied comparable USD pay ranges, and 3 contained verified skills in the analyzed excerpts.",
+  "insights": [
+    {
+      "topic": "Demand and volume",
+      "finding": "3 distinct relevant posting(s) in the selected boards. 1 of 3 with known publication dates appeared in the last 30 days. Top employers: Figma (1), Robinhood (1), Stripe (1).",
+      "confidence": "Low",
+      "postings": 3
+    },
+    {
+      "topic": "Compensation",
+      "finding": "2 of 3 posting(s) disclosed detectable pay (66.7%). 2 range(s) were usable in USD per year. Median midpoint: USD 240,000. Middle 50% of midpoints: USD 238,000–USD 242,000.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "topic": "Skills",
+      "finding": "Most frequent verified skills: Python (2), SQL (2), AI tools (1), BigQuery (1), Causal inference (1).",
+      "confidence": "Low",
+      "postings": 3
+    }
+  ],
+  "recommendations": {
+    "title": "Data Scientist",
+    "salary_band": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "AI tools",
+      "BigQuery",
+      "Causal inference"
+    ]
+  },
+  "outlook": {
+    "rating": "Competitive",
+    "reason": "A provisional planning baseline. The observed openings alone cannot establish candidate supply or hiring difficulty."
+  },
+  "notes": {
+    "request": "Data Scientist, New York",
+    "as_of": "2026-12-12",
+    "preferences": {
+      "role": "Data Scientist",
+      "location": "New York",
+      "seniority": "",
+      "arrangement": "",
+      "currency": "USD"
+    },
+    "clarification": [],
+    "postings_analyzed": 3,
+    "searches": [
+      {
+        "round": 1,
+        "title": "Data Scientist",
+        "location": "New York",
+        "since": "2026-10-13",
+        "through": "2026-12-12",
+        "boards": [
+          "stripe",
+          "datadog",
+          "mongodb"
+        ],
+        "returned": 0,
+        "selection": "model"
+      },
+      {
+        "round": 2,
+        "title": "Data Scientist",
+        "location": "New York",
+        "since": "2026-08-14",
+        "through": "2026-12-12",
+        "boards": [
+          "stripe",
+          "datadog",
+          "mongodb",
+          "figma",
+          "robinhood",
+          "anthropic"
+        ],
+        "returned": 2,
+        "selection": "model"
+      },
+      {
+        "round": 3,
+        "title": "Data Scientist",
+        "location": "New York",
+        "since": "2025-12-12",
+        "through": "2026-12-12",
+        "boards": [
+          "stripe",
+          "datadog",
+          "mongodb",
+          "figma",
+          "robinhood",
+          "anthropic",
+          "reddit",
+          "affirm"
+        ],
+        "returned": 3,
+        "selection": "model"
+      }
+    ],
+    "assumptions": [
+      "The sample stayed below the 12-posting target after broadening. Treat it as directional.",
+      "Volume covers unique listings on selected Greenhouse job boards. It is not a census of open jobs or candidate supply.",
+      "Recency uses the source's first publication date. Undated matches are eligible only in the final round.",
+      "Compensation uses posted ranges and their midpoints. Hourly pay is annualized at 2,080 hours. No FX or compensation forecasts.",
+      "Skill counts use verified mentions from a 2,000-character qualifications excerpt, or the opening excerpt if no qualifications heading was found."
+    ]
+  },
+  "evidence": [
+    {
+      "id": "figma:5242627004",
+      "title": "Data Scientist, Marketing",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004",
+      "employer": "Figma",
+      "published": "2026-11-23",
+      "skills": [
+        "Causal inference",
+        "Statistical analysis"
+      ],
+      "salary": {
+        "low": 140000.0,
+        "high": 348000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "stripe:3545642",
+      "title": "PhD Data Scientist, Intern",
+      "location": "New York, Seattle, South San Francisco HQ",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+      "employer": "Stripe",
+      "published": "2026-10-01",
+      "skills": [
+        "AI tools",
+        "Data pipelines",
+        "Model development",
+        "Python",
+        "SQL"
+      ],
+      "salary": null,
+      "salary_disclosed": false
+    },
+    {
+      "id": "robinhood:3497706",
+      "title": "Staff Data Scientist (People Analytics & Insights)",
+      "location": "Bellevue, WA; Chicago, IL; Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8072766?t=gh_src=&gh_jid=8072766",
+      "employer": "Robinhood",
+      "published": "2026-07-20",
+      "skills": [
+        "BigQuery",
+        "dbt",
+        "Experimental design",
+        "Psychometrics",
+        "Python",
+        "Snowflake",
+        "SQL"
+      ],
+      "salary": {
+        "low": 217000.0,
+        "high": 255000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    }
+  ]
+}

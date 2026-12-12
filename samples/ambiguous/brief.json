@@ -1,0 +1,350 @@
+{
+  "role": "Software Engineer",
+  "location": "New York",
+  "summary": "The selected Greenhouse boards yielded 12 distinct Software Engineer posting(s) for New York. 9 supplied comparable USD pay ranges, and 12 contained verified skills in the analyzed excerpts.",
+  "insights": [
+    {
+      "topic": "Demand and volume",
+      "finding": "12 distinct relevant posting(s) in the selected boards. 6 of 12 with known publication dates appeared in the last 30 days. Top employers: MongoDB (10), Stripe (2).",
+      "confidence": "Medium",
+      "postings": 12
+    },
+    {
+      "topic": "Compensation",
+      "finding": "10 of 12 posting(s) disclosed detectable pay (83.3%). 9 range(s) were usable in USD per year. Median midpoint: USD 187,000. Middle 50% of midpoints: USD 148,000–USD 187,000.",
+      "confidence": "Medium",
+      "postings": 9
+    },
+    {
+      "topic": "Skills",
+      "finding": "Most frequent verified skills: C# (2), distributed backend systems (2), distributed systems (2), Go (2), Java (2).",
+      "confidence": "Medium",
+      "postings": 12
+    }
+  ],
+  "recommendations": {
+    "title": "Software Engineer",
+    "salary_band": "USD 148,000–USD 187,000 per year",
+    "skills": [
+      "C#",
+      "distributed backend systems",
+      "distributed systems",
+      "Go",
+      "Java"
+    ]
+  },
+  "outlook": {
+    "rating": "Competitive",
+    "reason": "A provisional planning baseline. The observed openings alone cannot establish candidate supply or hiring difficulty."
+  },
+  "notes": {
+    "request": "Engineer, United States",
+    "as_of": "2026-12-12",
+    "preferences": {
+      "role": "Software Engineer",
+      "location": "New York",
+      "seniority": "",
+      "arrangement": "",
+      "currency": "USD"
+    },
+    "clarification": [
+      {
+        "field": "role",
+        "prompt": "Which specific job title should I search for under Engineer?",
+        "answer": "Software Engineer"
+      },
+      {
+        "field": "location",
+        "prompt": "Which city or hiring market should I search? You can explicitly confirm a region.",
+        "answer": "New York"
+      }
+    ],
+    "postings_analyzed": 12,
+    "searches": [
+      {
+        "round": 1,
+        "title": "Software Engineer",
+        "location": "New York",
+        "since": "2026-10-13",
+        "through": "2026-12-12",
+        "boards": [
+          "stripe",
+          "datadog",
+          "mongodb"
+        ],
+        "returned": 12,
+        "selection": "model"
+      }
+    ],
+    "assumptions": [
+      "The user explicitly confirmed a broad region. Results are limited to board locations naming that region.",
+      "Volume covers unique listings on selected Greenhouse job boards. It is not a census of open jobs or candidate supply.",
+      "Recency uses the source's first publication date. Undated matches are eligible only in the final round.",
+      "Compensation uses posted ranges and their midpoints. Hourly pay is annualized at 2,080 hours. No FX or compensation forecasts.",
+      "Skill counts use verified mentions from a 2,000-character qualifications excerpt, or the opening excerpt if no qualifications heading was found."
+    ]
+  },
+  "evidence": [
+    {
+      "id": "stripe:3478020",
+      "title": "Staff Software Engineer, Core Infrastructure",
+      "location": "Seattle, San Francisco, New York",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477185",
+      "employer": "Stripe",
+      "published": "2026-12-11",
+      "skills": [
+        "data driven cost performance tradeoffs",
+        "handling critical incidents",
+        "operational excellence"
+      ],
+      "salary": null,
+      "salary_disclosed": false
+    },
+    {
+      "id": "mongodb:3645007",
+      "title": "Software Engineer 3, Billing Platform",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729",
+      "employer": "MongoDB",
+      "published": "2026-12-09",
+      "skills": [
+        "building backend systems",
+        "critical production systems",
+        "distributed systems",
+        "object-oriented programming language",
+        "relational databases at scale",
+        "working with engineering leaders",
+        "written and verbal communication"
+      ],
+      "salary": null,
+      "salary_disclosed": true
+    },
+    {
+      "id": "stripe:3596193",
+      "title": "Software Engineer, Terminal Developer Productivity",
+      "location": "US - San Francisco, Seattle, New York City",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+      "employer": "Stripe",
+      "published": "2026-12-08",
+      "skills": [
+        "automated testing infrastructure",
+        "CI/CD tooling and pipelines",
+        "collaborative environment",
+        "cross-team technical initiatives or standards",
+        "mobile and backend systems",
+        "modern build systems",
+        "scalable, resilient and observable systems",
+        "simple, robust and scalable designs",
+        "technical leadership",
+        "technical vision"
+      ],
+      "salary": null,
+      "salary_disclosed": false
+    },
+    {
+      "id": "mongodb:3627440",
+      "title": "Senior Software Engineer, Atlas Clusters Platform",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8463005",
+      "employer": "MongoDB",
+      "published": "2026-12-08",
+      "skills": [
+        "design principles",
+        "on-call rotation"
+      ],
+      "salary": {
+        "low": 126000.0,
+        "high": 248000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3425615",
+      "title": "Senior Software Engineer",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7870848",
+      "employer": "MongoDB",
+      "published": "2026-11-25",
+      "skills": [
+        "core values",
+        "Linux"
+      ],
+      "salary": {
+        "low": 101000.0,
+        "high": 273000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3624238",
+      "title": "Senior Software Engineer, Cloud Payments",
+      "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+      "employer": "MongoDB",
+      "published": "2026-11-18",
+      "skills": [
+        "engineering decisions",
+        "resilience and auditability",
+        "software lifecycle"
+      ],
+      "salary": {
+        "low": 126000.0,
+        "high": 248000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3608317",
+      "title": "Software Engineer 3, Agentic Integrations",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
+      "employer": "MongoDB",
+      "published": "2026-11-11",
+      "skills": [
+        "actionable diagnostics",
+        "API clients",
+        "latency and failure metrics",
+        "production-quality code",
+        "structured logs",
+        "tool definitions",
+        "traces"
+      ],
+      "salary": {
+        "low": 106000.0,
+        "high": 190000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3615111",
+      "title": "Software Engineer 3, Atlas Agent Engine",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
+      "employer": "MongoDB",
+      "published": "2026-11-11",
+      "skills": [
+        "AI frameworks and tools",
+        "debugging",
+        "distributed systems",
+        "enterprise authentication and identity management",
+        "multi-tenant security",
+        "performance tuning"
+      ],
+      "salary": {
+        "low": 106000.0,
+        "high": 209000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3609547",
+      "title": "Software Engineer 3, Atlas Clusters Platform",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
+      "employer": "MongoDB",
+      "published": "2026-11-11",
+      "skills": [
+        "C#",
+        "cloud environments",
+        "distributed backend systems",
+        "Go",
+        "Java",
+        "Kubernetes",
+        "React",
+        "TypeScript"
+      ],
+      "salary": {
+        "low": 106000.0,
+        "high": 190000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3615311",
+      "title": "Software Engineer 3, Atlas Clusters Workload Management",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902",
+      "employer": "MongoDB",
+      "published": "2026-11-11",
+      "skills": [
+        "AWS",
+        "Azure",
+        "C#",
+        "distributed backend systems",
+        "GCP",
+        "Go",
+        "Java",
+        "Kubernetes",
+        "React",
+        "TypeScript"
+      ],
+      "salary": {
+        "low": 106000.0,
+        "high": 190000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3610116",
+      "title": "Senior Software Engineer, Database Integration & Observability",
+      "location": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
+      "employer": "MongoDB",
+      "published": "2026-11-05",
+      "skills": [
+        "algorithms",
+        "C++",
+        "C/C++",
+        "concurrency",
+        "data structures",
+        "observability tooling",
+        "Rust",
+        "software design architecture"
+      ],
+      "salary": {
+        "low": 126000.0,
+        "high": 248000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    },
+    {
+      "id": "mongodb:3579822",
+      "title": "Principal Software Engineer, Security",
+      "location": "New York City; Seattle; United States",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8274032",
+      "employer": "MongoDB",
+      "published": "2026-10-16",
+      "skills": [
+        "M&A security due diligence",
+        "partner/vendor risk assessments",
+        "security engineering",
+        "storage architecture",
+        "technical communities",
+        "technical judgment"
+      ],
+      "salary": {
+        "low": 203000.0,
+        "high": 399000.0,
+        "currency": "USD",
+        "period": "year"
+      },
+      "salary_disclosed": true
+    }
+  ]
+}
